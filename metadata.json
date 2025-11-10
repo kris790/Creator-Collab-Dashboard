@@ -1,0 +1,5 @@
+{
+  "name": "CreatorCollab Dashboard",
+  "description": "A lightweight web platform for creators to collaborate and share revenue transparently. This UI showcases core components like project management, collaborator revenue splits, and transaction history.",
+  "requestFramePermissions": []
+}
